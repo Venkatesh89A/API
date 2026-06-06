@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-qkd7jdni9ohe*5@_9po@v*1k1dr*b=oei$(c=*03ue5wv7oz-m
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -123,3 +123,4 @@ REST_FRAMEWORK = {
     'rest_framework.pagination.PageNumberPagination',
     'PAGE_SIZE':2
 }
+STATIC_ROOT = BASE_DIR / 'staticfiles'
